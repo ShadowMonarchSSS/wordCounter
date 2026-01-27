@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(6, 6, 36);">
+    <header style="display: flex; justify-content: space-around;">
+        <p style="color: white; font-size: x-large;">Character Counter</p>
+        <div style="background-color: rgb(36, 36, 62); border-radius:30%; padding: 1rem;">
+            <img width="40px" src="https://img.icons8.com/m_rounded/512/FFFFFF/settings.png" alt="">
+        </div>
+    </header>
+    <section style="display: flex; flex-direction: column;justify-content: center;align-items: center;">
+        <p style="color: white; text-align: center; font-weight: bold; font-size: 3rem; font-family: sans-serif;">
+            Analyze Your text <br>
+            in real time
+        </p>
+        <div>
+            <input class="textElement" style=" background-color: rgb(52, 51, 49); border: none;max-width:60rem; width:60rem; padding: 1rem; padding-bottom:10rem; font-size: larger; color: white;" type="text" placeholder="start typing here">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+                <div style="color: white; display: flex; align-items: center; gap:1rem;">
+                    <div style="display: flex; align-items: center;">
+                        <input type="checkbox">
+                        <p>Exclude spaces</p>
+                    </div>
+                    <div style="display: flex;align-items: center;">
+                        <input type="checkbox">
+                        <p>Set character limit</p>
+                    </div>
+                </div>
+                <div style="color: white;">
+                    Apprx heading time:0 minute
+                </div>
+            </div>
+            
+        </div>
+        <br>
+        <main style="display: flex;align-items: center; gap:2rem;">
+            <div style="background-color: rgb(197, 127, 243); display: flex;flex-direction:column; padding: 2rem; padding-right: 11rem;border-radius:30px;">
+                <div style="font-weight: bolder; font-size: 3rem; " class="characters">00</div>
+                <p>Total Characters</p>
+            </div>
+              <div style="background-color: rgb(243, 158, 127); display: flex;flex-direction:column; padding: 2rem; padding-right: 11rem;border-radius:30px;">
+                <div style="font-weight: bolder; font-size: 3rem;" class="word">00</div>
+                <p>Word Counts</p>
+            </div>
+               <div style="background-color: rgb(250, 104, 51); display: flex;flex-direction:column; padding: 2rem; padding-right: 11rem;border-radius:30px;">
+                <div style="font-weight: bolder; font-size: 3rem; " class="sentence">00</div>
+                <p>Sentence count</p>
+            </div>
+        </main>
+    </section>
+    <script src="count.js">
+    </script>
+</body>
+</html>
